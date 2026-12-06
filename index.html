@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>КухниВариант — кухни на заказ в Москве и области</title>
+  <meta name="description" content="Кухни по индивидуальным размерам, шкафы-купе, гардеробные. Замер, доставка, установка. 5,0 на Яндекс Картах по 102 отзывам.">
+  <link rel="preload" href="fonts/manrope-cyrillic-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- ===== Яндекс Метрика: место под счётчик =====
+       Номер счётчика — уточнить. Вставьте сюда код из metrika.yandex.ru
+       и раскомментируйте вызовы ym(...) в js/quiz.js (цели квиза).
+  ===== /Яндекс Метрика ===== -->
+</head>
+<body>
+
+<header class="header">
+  <div class="container header__row">
+    <a class="logo" href="#top">Кухни<span>Вариант</span></a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="#quiz">Расчёт</a>
+      <a href="#works">Работы</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#process">Как работаем</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <a class="header__phone" href="tel:+79263247172">+7 (926) 324-71-72</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 1. Первый экран -->
+  <section class="hero">
+    <div class="container hero__grid">
+      <div>
+        <div class="hero__rating">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          5,0 на Яндекс Картах · 102 отзыва
+        </div>
+        <h1>Кухни на заказ в Москве и области — <em>5,0 по 102 отзывам</em></h1>
+        <p class="hero__text">Кухни по индивидуальным размерам, шкафы-купе и гардеробные. Полный цикл: от замера до установки.</p>
+        <div class="hero__actions">
+          <a class="btn" href="#quiz">Рассчитать стоимость</a>
+          <a class="btn btn--ghost" href="tel:+79263247172">Позвонить</a>
+        </div>
+      </div>
+      <div class="hero__media ph">
+        <img src="photos/kitchen-1.jpg" alt="Серая кухня с островом — работа КухниВариант" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Квиз -->
+  <section class="section section--alt" id="quiz">
+    <div class="container">
+      <h2>Рассчитайте стоимость кухни</h2>
+      <p class="section__lead">5 коротких вопросов — и мы свяжемся с вами с расчётом.</p>
+
+      <form class="quiz" id="quizForm" novalidate>
+        <div class="quiz__progress" aria-hidden="true"><div class="quiz__bar" id="quizBar"></div></div>
+        <div class="quiz__counter" id="quizCounter" aria-live="polite">Шаг 1 из 5</div>
+
+        <fieldset class="quiz__step is-active" data-step="1">
+          <legend>Какая форма кухни?</legend>
+          <div class="options">
+            <label class="option"><input type="radio" name="shape" value="Прямая"><span>Прямая</span></label>
+            <label class="option"><input type="radio" name="shape" value="Угловая"><span>Угловая</span></label>
+            <label class="option"><input type="radio" name="shape" value="П-образная"><span>П-образная</span></label>
+            <label class="option"><input type="radio" name="shape" value="С островом"><span>С островом</span></label>
+            <label class="option"><input type="radio" name="shape" value="Не знаю"><span>Пока не знаю</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="quiz__step" data-step="2">
+          <legend>Длина кухни, метров</legend>
+          <div class="options">
+            <label class="option"><input type="radio" name="length" value="до 2 м"><span>До 2 м</span></label>
+            <label class="option"><input type="radio" name="length" value="2–3 м"><span>2–3 м</span></label>
+            <label class="option"><input type="radio" name="length" value="3–4 м"><span>3–4 м</span></label>
+            <label class="option"><input type="radio" name="length" value="4–5 м"><span>4–5 м</span></label>
+            <label class="option"><input type="radio" name="length" value="больше 5 м"><span>Больше 5 м</span></label>
+            <label class="option"><input type="radio" name="length" value="не знаю"><span>Не знаю — нужен замер</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="quiz__step" data-step="3">
+          <legend>Материал фасадов</legend>
+          <div class="options">
+            <label class="option"><input type="radio" name="material" value="ЛДСП"><span>ЛДСП</span></label>
+            <label class="option"><input type="radio" name="material" value="МДФ в плёнке"><span>МДФ в плёнке</span></label>
+            <label class="option"><input type="radio" name="material" value="МДФ эмаль"><span>МДФ эмаль</span></label>
+            <label class="option"><input type="radio" name="material" value="Пластик"><span>Пластик</span></label>
+            <label class="option"><input type="radio" name="material" value="Нужна консультация"><span>Нужна консультация</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="quiz__step" data-step="4">
+          <legend>Когда нужна кухня?</legend>
+          <div class="options">
+            <label class="option"><input type="radio" name="when" value="Как можно скорее"><span>Как можно скорее</span></label>
+            <label class="option"><input type="radio" name="when" value="В течение месяца"><span>В течение месяца</span></label>
+            <label class="option"><input type="radio" name="when" value="Через 1–3 месяца"><span>Через 1–3 месяца</span></label>
+            <label class="option"><input type="radio" name="when" value="Пока присматриваюсь"><span>Пока присматриваюсь</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="quiz__step" data-step="5">
+          <legend>Какой бюджет планируете?</legend>
+          <div class="options">
+            <label class="option"><input type="radio" name="budget" value="до 150 тыс. ₽"><span>До 150 тыс. ₽</span></label>
+            <label class="option"><input type="radio" name="budget" value="150–300 тыс. ₽"><span>150–300 тыс. ₽</span></label>
+            <label class="option"><input type="radio" name="budget" value="300–500 тыс. ₽"><span>300–500 тыс. ₽</span></label>
+            <label class="option"><input type="radio" name="budget" value="более 500 тыс. ₽"><span>Более 500 тыс. ₽</span></label>
+            <label class="option"><input type="radio" name="budget" value="Пока не знаю"><span>Пока не знаю</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="quiz__step" data-step="6">
+          <legend>Куда прислать расчёт?</legend>
+          <label class="field">
+            <span class="field__label">Имя</span>
+            <input type="text" name="name" autocomplete="given-name" required>
+          </label>
+          <label class="field">
+            <span class="field__label">Телефон</span>
+            <input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" required>
+          </label>
+          <label class="consent">
+            <input type="checkbox" name="consent" id="consent">
+            <span>Я согласен на обработку персональных данных</span>
+          </label>
+          <div class="form-error" id="formError" role="alert"></div>
+        </fieldset>
+
+        <div class="quiz__nav" id="quizNav">
+          <button type="button" class="btn btn--ghost" id="prevBtn" hidden>Назад</button>
+          <button type="button" class="btn" id="nextBtn" disabled>Далее</button>
+          <button type="submit" class="btn" id="submitBtn" hidden>Получить расчёт</button>
+        </div>
+
+        <div class="quiz__done" id="quizDone" role="status">
+          <h3>Спасибо! Заявка принята.</h3>
+          <p>Мы перезвоним вам по указанному номеру.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- 3. Галерея -->
+  <section class="section" id="works">
+    <div class="container">
+      <h2>Наши работы</h2>
+      <div class="tabs" role="tablist" aria-label="Категории работ">
+        <button class="tab" role="tab" aria-selected="true" data-filter="all">Все</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="kitchen">Кухни</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="wardrobe">Шкафы</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="dressing">Гардеробные</button>
+      </div>
+      <div class="gallery" id="gallery">
+        <figure class="gallery__item" data-cat="kitchen"><img src="photos/kitchen-1.jpg" alt="Серая кухня с островом" loading="lazy"></figure>
+        <figure class="gallery__item" data-cat="kitchen"><img src="photos/kitchen-2.jpg" alt="Угловая кухня с белым и графитовым фасадом" loading="lazy"></figure>
+        <figure class="gallery__item" data-cat="kitchen"><img src="photos/kitchen-3.jpg" alt="Угловая кухня графит и дерево" loading="lazy"></figure>
+        <figure class="gallery__item" data-cat="kitchen"><img src="photos/kitchen-4.jpg" alt="Угловая кухня с деревянными фасадами" loading="lazy"></figure>
+        <figure class="gallery__item" data-cat="kitchen"><img src="photos/kitchen-5.jpg" alt="Светло-серая угловая кухня" loading="lazy"></figure>
+        <figure class="gallery__item" data-cat="kitchen"><img src="photos/kitchen-6.jpg" alt="Классическая кухня с островом" loading="lazy"></figure>
+        <figure class="gallery__item" data-cat="kitchen"><img src="photos/kitchen-7.jpg" alt="Кухня с зелёными фасадами и бетонной столешницей" loading="lazy"></figure>
+        <figure class="gallery__item" data-cat="kitchen"><img src="photos/kitchen-8.jpg" alt="Светлая угловая кухня с вытяжкой" loading="lazy"></figure>
+        <figure class="gallery__item" data-cat="wardrobe"><img src="photos/wardrobe-1.jpg" alt="Распашной шкаф во всю стену с рабочим местом" loading="lazy"></figure>
+        <figure class="gallery__item" data-cat="wardrobe"><img src="photos/wardrobe-2.jpg" alt="Шкаф с зеркальными дверями в спальне" loading="lazy"></figure>
+        <figure class="gallery__item" data-cat="wardrobe"><img src="photos/wardrobe-3.jpg" alt="Шкаф в прихожей с открытыми полками" loading="lazy"></figure>
+        <figure class="gallery__item" data-cat="wardrobe"><img src="photos/wardrobe-4.jpg" alt="Белый шкаф с зеркальными дверями" loading="lazy"></figure>
+        <figure class="gallery__item" data-cat="wardrobe"><img src="photos/wardrobe-5.jpg" alt="Шкаф во всю стену с нишей под ТВ" loading="lazy"></figure>
+        <figure class="gallery__item" data-cat="wardrobe"><img src="photos/wardrobe-6.jpg" alt="Шкаф с открытыми нишами" loading="lazy"></figure>
+        <figure class="gallery__item" data-cat="dressing"><img src="photos/dressing-1.jpg" alt="Гардеробная с открытыми полками и подсветкой" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Почему мы -->
+  <section class="section section--alt" id="why">
+    <div class="container">
+      <h2>Почему КухниВариант</h2>
+      <div class="facts">
+        <div class="fact"><div class="fact__big">5,0</div><p>Рейтинг на Яндекс Картах</p></div>
+        <div class="fact"><div class="fact__big">102</div><p>отзыва клиентов с оценкой 5,0</p></div>
+        <div class="fact"><div class="fact__big">Под ключ</div><p>Полный цикл: замер, доставка и установка</p></div>
+        <div class="fact"><div class="fact__big">По размерам</div><p>Кухни, шкафы-купе и гардеробные под ваше помещение — по Москве и области</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Отзывы (дословно с kuhnivariant.clients.site) -->
+  <section class="section" id="reviews">
+    <div class="container">
+      <h2>Отзывы клиентов</h2>
+      <p class="section__lead"><span class="stars" aria-hidden="true">★★★★★</span> 5,0 на Яндекс Картах · 102 отзыва</p>
+      <div class="reviews">
+        <figure class="review">
+          <figcaption class="review__head"><cite class="review__name">Юлия С.</cite><span class="review__date">14 марта</span></figcaption>
+          <blockquote><p>Заказывали кухню в КухниВариант по индивидуальным размерам, у нас сложный угол и трубы на стене. Замерщик всё учёл, проект согласовали быстро. Привезли в срок, собрали аккуратно, ничего не поцарапали. По ощущениям качество материалов хорошее, фурнитура работает плавно.</p></blockquote>
+        </figure>
+        <figure class="review">
+          <figcaption class="review__head"><cite class="review__name">Элина Абдулкадырова</cite><span class="review__date">6 августа</span></figcaption>
+          <blockquote><p>Заказали мебель в новую квартиру и ровно через месяц нам ее привезли и наследующий день уже собрали очень здорово спасибо</p></blockquote>
+        </figure>
+        <figure class="review">
+          <figcaption class="review__head"><cite class="review__name">Виолетта Бокова</cite><span class="review__date">27 июня</span></figcaption>
+          <blockquote><p>Очень понравилась работа сотрудников. Быстрый замер , профессиональная работа, а также сотрудники очень вежливые. Заказывала шкаф в спальню , цены соответствуют качеству!</p></blockquote>
+        </figure>
+      </div>
+      <p class="reviews__more">Все 102 отзыва — <a href="https://yandex.ru/maps/org/204854935805/reviews/" target="_blank" rel="noopener">на Яндекс Картах</a></p>
+    </div>
+  </section>
+
+  <!-- 6. Как работаем -->
+  <section class="section section--alt" id="process">
+    <div class="container">
+      <h2>Как мы работаем</h2>
+      <ol class="steps">
+        <li><h3>Замер</h3><p>Приезжаем и снимаем точные размеры помещения.</p></li>
+        <li><h3>Проект</h3><p>Готовим проект по вашим размерам и пожеланиям.</p></li>
+        <li><h3>Договор</h3><p>Фиксируем проект, стоимость и сроки в договоре.</p></li>
+        <li><h3>Производство</h3><p>Изготавливаем мебель по согласованному проекту.</p></li>
+        <li><h3>Монтаж</h3><p>Доставляем и устанавливаем мебель.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 7. Контакты -->
+  <section class="section" id="contacts">
+    <div class="container contacts__grid">
+      <div>
+        <h2>Контакты</h2>
+        <a class="contacts__phone" href="tel:+79263247172">+7 (926) 324-71-72</a>
+        <p class="contacts__addr">Москва, Коммунарка, Прокшинский проспект, 9<br>Работаем по Москве и Московской области</p>
+        <div class="contacts__actions">
+          <a class="btn" href="tel:+79263247172">Позвонить</a>
+          <a class="btn btn--vk" href="https://vk.com/moskuhnivariant" target="_blank" rel="noopener">Мы во ВКонтакте</a>
+        </div>
+      </div>
+      <div class="map">
+        <iframe src="https://yandex.ru/map-widget/v1/?ll=37.42916%2C55.591599&amp;mode=search&amp;oid=204854935805&amp;ol=biz&amp;z=16" title="КухниВариант на Яндекс Картах" loading="lazy" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p>© КухниВариант, Москва</p>
+    <p class="footer__demo">Демо-версия, подготовлена для КухниВариант. Заявки с этой страницы не отправляются</p>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn" href="tel:+79263247172">Позвонить</a>
+  <a class="btn btn--ghost" style="background:#fff" href="#quiz">Расчёт</a>
+</div>
+
+<script src="js/quiz.js"></script>
+</body>
+</html>
